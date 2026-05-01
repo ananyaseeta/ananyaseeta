@@ -64,13 +64,12 @@
 ## ✦ GitHub Stats ✦
 
 <p align="center">
-<img src="https://nirzak-streak-stats.vercel.app/?user=23f3000678&theme=tokyonight&hide_border=false"/>
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=23f3000678&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
 </p>
-
 ---
 
 ## ✦ Philosophy ✦
