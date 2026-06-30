@@ -40,7 +40,7 @@
 ## ✦ Contribution Activity ✦
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=23f3000678&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ananyaseeta&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
@@ -64,11 +64,11 @@
 ## ✦ GitHub Stats ✦
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=23f3000678&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=ananyaseeta&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=23f3000678&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ananyaseeta&show_icons=true&theme=tokyonight" />
 </p>
 ---
 
