@@ -13,8 +13,11 @@
 I'm a Computer Science student exploring **AI, ML, and practical AI systems**.
 
 ✧ Interested in **AI research, explainability, and trustworthy AI**
+
 ✧ Experience with **ML experimentation, technical research, and literature reviews**
+
 ✧ Built AI-focused projects involving **confidence, uncertainty, and explainable responses**
+
 ✧ Interested in understanding how AI systems can become more **useful, reliable, and understandable**
 
 ---
@@ -22,8 +25,11 @@ I'm a Computer Science student exploring **AI, ML, and practical AI systems**.
 # ✧ What I'm Working On ✧
 
 ➤ Strengthening my foundations in **AI/ML and core computer science**
+
 ➤ Building practical AI projects and experimenting with ML approaches
+
 ➤ Exploring **explainability and trustworthy AI**
+
 ➤ Learning more about how AI systems can be evaluated and improved
 
 ---
@@ -31,10 +37,15 @@ I'm a Computer Science student exploring **AI, ML, and practical AI systems**.
 # ✦ Research Interests ✦
 
 ✧ Explainable & Trustworthy AI
+
 ✧ AI System Behavior & Reliability
+
 ✧ Generative AI and LLMs
+
 ✧ Anomaly Detection
+
 ✧ AI for Security
+
 ✧ Applied Machine Learning
 
 ---
@@ -100,12 +111,14 @@ I'm still figuring out the answer.
   <img src="https://streak-stats.demolab.com?user=ananyaseeta&theme=tokyonight" />
 </p>
 
+
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ananyaseeta&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ananyaseeta&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:141E30&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:141E30&height=120&section=footer&animation=fadeIn"/>
 </p>
