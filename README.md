@@ -1,47 +1,57 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&color=FF61D2&center=true&vCenter=true&width=800&lines=Hii+I'm+Ananya+S;AI+%7C+XAI+%7C+Research+Enthusiast;Building+Intelligent+Systems+with+Clarity" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&color=FF61D2&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ananya+S;AI+%7C+ML+%7C+Research;Building+and+Learning+Along+the+Way" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:141E30&height=220&section=header&text=Welcome%20to%20My%20Git%20Hub&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:141E30&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 ---
 
 # ✦ About Me ✦
 
-✧ B.Tech CSE Student exploring **AI, ML & Explainable AI (XAI)**  
-✧ Building core CS foundations → LRU Cache, AVL Trees, DSA mastery  
-✧ Deeply curious about **LLM behavior, hallucination analysis & model interpretability**  
-✧ Interested in anomaly detection, SHAP, Grad-CAM & cognitive XAI systems  
-✧ Preparing for research-focused AI portfolio (Oct–Nov goal ☆)
+I'm a Computer Science student exploring **AI, ML, and practical AI systems**.
+
+✧ Interested in **AI research, explainability, and trustworthy AI**
+✧ Experience with **ML experimentation, technical research, and literature reviews**
+✧ Built AI-focused projects involving **confidence, uncertainty, and explainable responses**
+✧ Interested in understanding how AI systems can become more **useful, reliable, and understandable**
 
 ---
 
-# ✧ Current Focus ✧
+# ✧ What I'm Working On ✧
 
-➤ Advanced Data Structures & Algorithms  
-➤ Explainable AI & Model Transparency  
-➤ Full Stack + Cloud (MERN & AWS basics)  
-➤ Research-style AI project building  
+➤ Strengthening my foundations in **AI/ML and core computer science**
+➤ Building practical AI projects and experimenting with ML approaches
+➤ Exploring **explainability and trustworthy AI**
+➤ Learning more about how AI systems can be evaluated and improved
 
 ---
 
 # ✦ Research Interests ✦
 
-✧ LLM Behavior Analysis  
-✧ Explainability & Interpretability  
-✧ AI for Security (Explainable Intrusion Detection)  
-✧ Memory Degradation in Language Models  
-✧ Trustworthy & Ethical AI Systems  
+✧ Explainable & Trustworthy AI
+✧ AI System Behavior & Reliability
+✧ Generative AI and LLMs
+✧ Anomaly Detection
+✧ AI for Security
+✧ Applied Machine Learning
 
 ---
 
-## ✦ Contribution Activity ✦
+## ✦ Selected Work ✦
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ananyaseeta&theme=tokyo-night&hide_border=true"/>
-</p>
+### 🔹 Trust-Aware AI Learning Platform
+
+An AI-focused learning platform exploring **confidence scoring, uncertainty detection, and explainable responses**.
+
+### 🔹 Eligibility-First Community Access Platform
+
+An AI-powered platform for **eligibility assessment and recommendation**, combining AI workflows with rule-based evaluation and explainable results.
+
+### 🔹 AI Research & Experimentation
+
+Experience with **technical research, literature reviews, ML experimentation, and technical reporting**, including experimentation with ML models using Kaggle datasets.
 
 ---
 
@@ -49,18 +59,41 @@
 
 <p align="center">
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge\&logo=c\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge\&logo=amazon-aws\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 
 </p>
 
 ---
+
+## ✦ Research & Achievements ✦
+
+📄 **Published Research Paper**
+*AI-Driven Security Systems and Intelligent Threat Response Using Autonomous Cyber Defense*
+Published with IGI Global Scientific Publishing.
+
+🏆 **Salesforce AgentIQ Hackathon**
+Developed **AutoResolve**, an AI-powered proactive banking support system for detecting transaction anomalies such as failed payments, ATM cash errors, delayed transactions, and hidden subscriptions.
+
+---
+
+## ✦ Currently Curious About ✦
+
+> How do we make AI systems not only useful, but also easier to understand and trust?
+
+I'm still figuring out the answer.
+
+---
+
 ## ✦ GitHub Stats ✦
 
 <p align="center">
@@ -70,15 +103,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ananyaseeta&show_icons=true&theme=tokyonight" />
 </p>
----
-
-## ✦ Philosophy ✦
-
-> "AI should not just be powerful ,it should be understandable."  
-
-✧ Building systems that think  
-✧ Explaining systems that decide  
-✧ Designing systems we can trust  
 
 ---
 
