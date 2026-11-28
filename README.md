@@ -88,7 +88,11 @@ Experience with **technical research, literature reviews, ML experimentation, an
 
 ## ✦ Research & Achievements ✦
 
-📄 **Published Research Paper**
+📄 **Published Research Chapter**
+*A Framework for Explainable Reasoning, Planning, and Action in LLM-Based Autonomous AI Agents*
+Published with IGI Global Scientific Publishing.
+
+📄 **Published Research Chapter**
 *AI-Driven Security Systems and Intelligent Threat Response Using Autonomous Cyber Defense*
 Published with IGI Global Scientific Publishing.
 
